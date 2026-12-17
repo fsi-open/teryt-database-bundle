@@ -22,8 +22,7 @@
         "symfony/css-selector": "^5.4|^6.4|^7.0",
         "doctrine/persistence": "^2.0|^3.0|^4.0",
         "doctrine/doctrine-fixtures-bundle": "^3.4|^4.0",
-        "robrichards/wse-php": "^2.0",
-        "robrichards/xmlseclibs": "^3.0"
+        "robrichards/wse-php": "^2.0|^3.0"
     },
     "require-dev": {
         "ext-pdo_sqlite": "*",
